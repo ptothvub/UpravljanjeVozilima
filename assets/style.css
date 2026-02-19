@@ -1,0 +1,89 @@
+bg-body-secondary {
+    background-color: #0d6efd !important;
+}
+
+.btn-success {
+    background-color: #0d6efd !important;
+    border-color: #0d6efd !important;
+}
+
+.sidebar-wrapper a {
+  color: #fff;
+}
+
+.sidebar-brand .brand-text {
+  margin-left: 0.5rem;
+  color: #fff;
+  transition: flex 0.3s ease-in-out, width 0.3s ease-in-out;
+}
+
+.small-box {
+    position: relative;
+    display: block;
+    border-radius: 0.5rem;
+    box-shadow: 0 0 1px rgba(0,0,0,.125), 0 1px 3px rgba(0,0,0,.2);
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.small-box > .inner {
+    padding: 20px;
+}
+
+.small-box h3 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin: 0 0 10px 0;
+    white-space: nowrap;
+    padding: 0;
+    position: relative;
+    z-index: 5;
+}
+
+.small-box p {
+    font-size: 1rem;
+    position: relative;
+    z-index: 5;
+}
+
+.small-box .icon {
+    color: rgba(0, 0, 0, 0.15);
+    position: absolute;
+    right: 15px;
+    top: 15px;
+    z-index: 0;
+    transition: transform 0.3s linear;
+}
+
+.small-box .icon > i {
+    font-size: 70px;
+    line-height: 1;
+}
+
+.small-box:hover .icon {
+    transform: scale(1.1);
+}
+
+.small-box .small-box-footer {
+    background-color: rgba(0, 0, 0, 0.1);
+    color: rgba(255, 255, 255, 0.8) !important;
+    display: block;
+    padding: 3px 0;
+    position: relative;
+    text-align: center;
+    text-decoration: none;
+    z-index: 10;
+}
+
+.small-box .small-box-footer:hover {
+    background-color: rgba(0, 0, 0, 0.15);
+    color: #fff !important;
+}
+
+.bg-warning .small-box-footer, .bg-warning .icon {
+    color: rgba(0, 0, 0, 0.4) !important;
+}
+
+.bg-info {
+    background-color: #0d6efd !important;
+}
